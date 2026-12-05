@@ -1,4 +1,4 @@
-# CPSC-Project-4
+# CPSC-Project-4 : Group 9: Tristan Alejandrino, Tara Faamatuainu, Hiep Le, Vic Mendoza, Benjamin Pham
 
 ## Problem 1 Code Instructions
 This was done with with C++17 with g++. It uses the following libraries: 
