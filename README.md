@@ -1,9 +1,13 @@
 # CPSC-Project-4
 
 ## Problem 1 Code Instructions
-This was done with with C++17 with g++. It uses the following libraries: [INSERT INFO]
+This was done with with C++17 with g++. It uses the following libraries: 
 
-Input is hardcoded into the program. Change the value for `[INSERT INFO]` if you'd like to test the program with other numbers.
+- `<iostream>` – Terminal output.
+- `<string>` – String storage and character comparisons.
+- `<vector>` – Dynamic storage of matching words and their starting indices.
+
+Input is hardcoded into the program. Change the values in arrays A and B within the main() function if you would like to test the program with different strings or target words.
 
 ### How to run
 Using VS Code, run the following with a C++ compatabile compiler in the terminal: `g++ Problem_1.cpp -o Problem_1`
