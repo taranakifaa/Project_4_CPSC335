@@ -1,4 +1,4 @@
-# Group 9
+Group 9: Tristan Alejandrino, Tara Faamatuainu, Hiep Le, Vic Mendoza, Benjamin Pham
 
 ## Mathematical Analysis
 
