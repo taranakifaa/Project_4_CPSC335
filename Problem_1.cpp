@@ -1,3 +1,5 @@
+//Group 9: Tristan Alejandrino, Tara Faamatuainu, Hiep Le, Vic Mendoza, Benjamin Pham
+
 #include <iostream>
 #include <string>
 #include <vector>
