@@ -84,21 +84,56 @@ vector<int> TargetTerms(string A[], string B[], int m)
 
 int main()
 {
-    // Array containing the concatenated city names
-    string A[] = {
-        "thismetoaklandrialtofullertonmarcolongchinofresnovallejoclovissimithound"
+// input 1 from in2a.txt
+    string A1[] = {
+        "sanoaklandrialtofullertonmarcolongbreacoronamodestoclovissimithousand"
     };
 
-    // Array containing the target words
-    string B[] = {
-        "marco", "clovis", "rialto", "oakland"
+    string B1[] = {
+        "brea", "modesto", "clovis", "corona"
     };
 
-    // Calculate the number of target words
-    int m = sizeof(B) / sizeof(B[0]);
+    int m1 = sizeof(B1) / sizeof(B1[0]);
 
-    // Call the algorithm
-    TargetTerms(A, B, m);
+    cout << "Input Array 1:" << endl;
+
+    TargetTerms(A1, B1, m1);
+
+    cout << endl;
+
+// input 2 from in2a.txt
+    string A2[] = {
+        "marcopolmonafremontrialtofullertonmarcolongfresnochinoclovissimisalinas"
+    };
+
+    string B2[] = {
+        "fullerton", "chino", "fremont", "fresno"
+    };
+
+    int m2 = sizeof(B2) / sizeof(B2[0]);
+
+    cout << "Input Array 2:" << endl;
+
+    TargetTerms(A2, B2, m2);
+
+    cout << endl;
+
+// input 3 from in2a.txt
+    string A3[] = {
+        "torranceoaklandrialtomarcooxnardchinofresnoirvineclovissimiorange"
+    };
+
+    string B3[] = {
+        "oxnard", "irvine", "orange", "marco"
+    };
+
+    int m3 = sizeof(B3) / sizeof(B3[0]);
+
+    cout << "Input Array 3:" << endl;
+
+    TargetTerms(A3, B3, m3);
+
+    cout << endl;
 
     return 0;
 }
